@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Productos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .producto {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .producto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .precio {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #1ebe5d;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🛍️ Mis Productos</h1>
+    <p style="text-align:center;">Ventas por WhatsApp</p>
+
+    <div class="productos">
+
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <img src="producto1.jpg" alt="Producto 1">
+            <h3>Producto 1</h3>
+            <p>Descripción breve del producto</p>
+            <p class="precio">$150 MXN</p>
+            <a class="btn" href="https://wa.me/521XXXXXXXXXX" target="_blank">
+                Comprar
+            </a>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <img src="producto2.jpg" alt="Producto 2">
+            <h3>Producto 2</h3>
+            <p>Descripción breve del producto</p>
+            <p class="precio">$300 MXN</p>
+            <a class="btn" href="https://wa.me/5215560001426" target="_blank">
+                Comprar
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
